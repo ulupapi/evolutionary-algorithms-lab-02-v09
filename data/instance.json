@@ -1,0 +1,211 @@
+{
+  "seed": 10215,
+  "slots": [
+    "Пн 09:00–10:30",
+    "Пн 10:45–12:15",
+    "Вт 09:00–10:30",
+    "Вт 10:45–12:15"
+  ],
+  "rooms": [
+    {
+      "id": "А-101",
+      "building": 0,
+      "capacity": 24
+    },
+    {
+      "id": "В-108",
+      "building": 2,
+      "capacity": 34
+    },
+    {
+      "id": "Б-205",
+      "building": 1,
+      "capacity": 44
+    },
+    {
+      "id": "А-212",
+      "building": 0,
+      "capacity": 54
+    },
+    {
+      "id": "В-301",
+      "building": 2,
+      "capacity": 64
+    },
+    {
+      "id": "Б-310",
+      "building": 1,
+      "capacity": 76
+    }
+  ],
+  "classes": [
+    {
+      "id": "C01",
+      "title": "Математический анализ",
+      "slot": 0,
+      "attendance": 50,
+      "preferred_building": 1
+    },
+    {
+      "id": "C02",
+      "title": "Математическая логика",
+      "slot": 0,
+      "attendance": 28,
+      "preferred_building": 1
+    },
+    {
+      "id": "C03",
+      "title": "Физика",
+      "slot": 0,
+      "attendance": 15,
+      "preferred_building": 0
+    },
+    {
+      "id": "C04",
+      "title": "Теория вероятностей",
+      "slot": 0,
+      "attendance": 58,
+      "preferred_building": 0
+    },
+    {
+      "id": "C05",
+      "title": "Базы данных",
+      "slot": 0,
+      "attendance": 24,
+      "preferred_building": 2
+    },
+    {
+      "id": "C06",
+      "title": "Дискретная математика",
+      "slot": 0,
+      "attendance": 35,
+      "preferred_building": 2
+    },
+    {
+      "id": "C07",
+      "title": "Алгоритмы",
+      "slot": 1,
+      "attendance": 13,
+      "preferred_building": 2
+    },
+    {
+      "id": "C08",
+      "title": "Дифференциальные уравнения",
+      "slot": 1,
+      "attendance": 35,
+      "preferred_building": 2
+    },
+    {
+      "id": "C09",
+      "title": "Методы оптимизации",
+      "slot": 1,
+      "attendance": 44,
+      "preferred_building": 1
+    },
+    {
+      "id": "C10",
+      "title": "Линейная алгебра",
+      "slot": 1,
+      "attendance": 25,
+      "preferred_building": 2
+    },
+    {
+      "id": "C11",
+      "title": "Программирование",
+      "slot": 1,
+      "attendance": 14,
+      "preferred_building": 0
+    },
+    {
+      "id": "C12",
+      "title": "Теория графов",
+      "slot": 1,
+      "attendance": 64,
+      "preferred_building": 1
+    },
+    {
+      "id": "C13",
+      "title": "Анализ данных",
+      "slot": 2,
+      "attendance": 31,
+      "preferred_building": 0
+    },
+    {
+      "id": "C14",
+      "title": "Инженерная графика",
+      "slot": 2,
+      "attendance": 62,
+      "preferred_building": 1
+    },
+    {
+      "id": "C15",
+      "title": "Архитектура ЭВМ",
+      "slot": 2,
+      "attendance": 17,
+      "preferred_building": 1
+    },
+    {
+      "id": "C16",
+      "title": "Электродинамика",
+      "slot": 2,
+      "attendance": 17,
+      "preferred_building": 0
+    },
+    {
+      "id": "C17",
+      "title": "Операционные системы",
+      "slot": 2,
+      "attendance": 20,
+      "preferred_building": 2
+    },
+    {
+      "id": "C18",
+      "title": "Экономика",
+      "slot": 2,
+      "attendance": 53,
+      "preferred_building": 2
+    },
+    {
+      "id": "C19",
+      "title": "Численные методы",
+      "slot": 3,
+      "attendance": 73,
+      "preferred_building": 0
+    },
+    {
+      "id": "C20",
+      "title": "Комбинаторика",
+      "slot": 3,
+      "attendance": 40,
+      "preferred_building": 1
+    },
+    {
+      "id": "C21",
+      "title": "Сети",
+      "slot": 3,
+      "attendance": 27,
+      "preferred_building": 0
+    },
+    {
+      "id": "C22",
+      "title": "Статистика",
+      "slot": 3,
+      "attendance": 13,
+      "preferred_building": 1
+    },
+    {
+      "id": "C23",
+      "title": "Математическое моделирование",
+      "slot": 3,
+      "attendance": 51,
+      "preferred_building": 0
+    },
+    {
+      "id": "C24",
+      "title": "Теория автоматов",
+      "slot": 3,
+      "attendance": 13,
+      "preferred_building": 2
+    }
+  ]
+}
